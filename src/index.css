@@ -1,0 +1,29 @@
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#root {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.book-cover {
+  height: 100%;
+  cursor: pointer;
+}
+
+.book-cover .card-img-top {
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+.book-cover.selected {
+  outline: 3px solid var(--bs-danger);
+}
